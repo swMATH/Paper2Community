@@ -1,0 +1,150 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "identifier": "swMATH2GNN",
+  "name": "swMATH2GNN",
+  "description": "A research project that mines swMATH and zbMATH metadata and integrates it into a Graph Neural Network (GNN) using Julia and Python. It builds a heterogeneous graph of software and articles (with software-to-software, article-to-article, and software-to-article edges) and aims to perform link prediction to determine the probability that a mathematical research paper references specific software. Developed as part of the research paper 'Enhancing Software Detection in Mathematical Research Articles Using Graph Neural Networks and Mathematics Knowledge Graph-Based Citation Modeling'.",
+  "version": "0.1.0",
+  "license": "https://spdx.org/licenses/MIT",
+  "codeRepository": "https://github.com/Mazztok45/swMATH2GNN",
+  "dateCreated": "2025",
+  "datePublished": "2025",
+  "programmingLanguage": [
+    {
+      "@type": "ComputerLanguage",
+      "name": "Julia"
+    },
+    {
+      "@type": "ComputerLanguage",
+      "name": "Python"
+    }
+  ],
+  "runtimePlatform": [
+    "Julia",
+    "Python 3"
+  ],
+  "operatingSystem": [
+    "Linux",
+    "macOS",
+    "Windows"
+  ],
+  "applicationCategory": "Scientific/Engineering :: Artificial Intelligence",
+  "developmentStatus": "active",
+  "keywords": [
+    "graph neural networks",
+    "GNN",
+    "link prediction",
+    "recommender systems",
+    "mathematical software",
+    "swMATH",
+    "zbMATH",
+    "knowledge graph",
+    "heterogeneous graph",
+    "citation modeling",
+    "software detection",
+    "scholarly metadata",
+    "mathematics"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Mazztok45",
+      "familyName": "",
+      "name": "Mazztok45"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Person",
+    "name": "Mazztok45"
+  },
+  "copyrightYear": 2025,
+  "maintainer": {
+    "@type": "Person",
+    "name": "Mazztok45"
+  },
+  "readme": "https://github.com/Mazztok45/swMATH2GNN/blob/main/README.md",
+  "softwareRequirements": [
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "Julia",
+      "name": "Julia",
+      "runtimePlatform": "Julia"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "Flux.jl",
+      "name": "Flux.jl",
+      "runtimePlatform": "Julia"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "CUDA.jl",
+      "name": "CUDA.jl",
+      "runtimePlatform": "Julia"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "DataFrames.jl",
+      "name": "DataFrames.jl",
+      "runtimePlatform": "Julia"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "CSV.jl",
+      "name": "CSV.jl",
+      "runtimePlatform": "Julia"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "JSON3.jl",
+      "name": "JSON3.jl",
+      "runtimePlatform": "Julia"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "HTTP.jl",
+      "name": "HTTP.jl",
+      "runtimePlatform": "Julia"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "Arrow.jl",
+      "name": "Arrow.jl",
+      "runtimePlatform": "Julia"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "MLLabelUtils.jl",
+      "name": "MLLabelUtils.jl",
+      "runtimePlatform": "Julia"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "StatsBase.jl",
+      "name": "StatsBase.jl",
+      "runtimePlatform": "Julia"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "Documenter.jl",
+      "name": "Documenter.jl",
+      "runtimePlatform": "Julia"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "torch",
+      "name": "PyTorch",
+      "runtimePlatform": "Python 3"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "torch-geometric",
+      "name": "PyTorch Geometric",
+      "runtimePlatform": "Python 3"
+    }
+  ],
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "name": "Enhancing Software Detection in Mathematical Research Articles Using Graph Neural Networks and Mathematics Knowledge Graph-Based Citation Modeling"
+  }
+}
