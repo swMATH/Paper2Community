@@ -1,4 +1,4 @@
-# swMATH2GNN
+# Paper2Community
 
 This project involves mining swMATH metadata and integrating it into a Graph Neural Network (GNN) using Julia and Python, as part of the research paper "Enhancing Software Detection in Mathematical Research Articles Using Graph Neural Networks and Mathematics Knowledge Graph-Based Citation Modeling".
 
