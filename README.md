@@ -48,3 +48,16 @@ The `TOML` file contains all necessary dependencies for the project.
 ---
 
 Feel free to reach out for any questions or contributions to the link prediction task. Any improvements or ideas are welcome!
+
+## Inspect a community without rerunning the pipeline
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/swMATH/Paper2Community/blob/main/notebooks/explore_community.ipynb)
+
+- `data/software_communities.csv` maps each of the 32,987 software packages to its Louvain community
+  (197 communities, resolution 1.0, `random_state=42`, Q = 0.6852), with name, citation count,
+  top-level MSC classes and zbMATH link.
+- `notebooks/explore_community.ipynb` summarises any community (default: community 73) in about a minute:
+  size, most-cited members, MSC classes, connectivity, and a drawing of its best-connected members.
+  It downloads about 6 MB and does not retrain anything.
+- `scripts/export_communities.py` regenerates the CSV from the Zenodo files and refuses to write it
+  unless the partition matches the one reported in the paper.
